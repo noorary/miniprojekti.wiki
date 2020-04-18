@@ -1,12 +1,10 @@
-# Definition of Done
-User storyille on määritelty hyväksymiskriteerit
+- User storyille on määritelty hyväksymiskriteerit
+    - Hyväksymiskriteerit dokumentoidaan Cucumberin featureiksi
 
-Hyväksymiskriteerit dokumentoidaan Cucumberin featureiksi
-Testikattavuus kohtuullinen (n. 70%)
+- Testikattavuus kohtuullinen (n. 70%)
 
-Asiakas pääsee näkemään koodin ja testien tilanteen CircleCI:stä
+- Asiakas pääsee näkemään koodin ja testien tilanteen CircleCI:stä
 
-Koodi on ylläpidettävyydeltään hyvää
-
-Järkevä ja selkeä nimeäminen, arkkitehtuuri
-Yhtenäinen koodityyli
+- Koodi on ylläpidettävyydeltään hyvää
+    - Järkevä ja selkeä nimeäminen, arkkitehtuuri
+    - Yhtenäinen koodityyli
